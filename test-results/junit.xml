@@ -1,0 +1,97 @@
+<testsuites id="" name="" tests="3" failures="1" skipped="1" errors="0" time="16.865843999999996">
+<testsuite name="specs\bank-reconciliation.spec.ts" timestamp="2026-05-25T23:09:32.281Z" hostname="chromium" tests="3" failures="1" skipped="1" time="13.525" errors="0">
+<testcase name="Bank Reconciliation - Basic Testing › should display bank transactions correctly" classname="specs\bank-reconciliation.spec.ts" time="0.4">
+</testcase>
+<testcase name="Bank Reconciliation - Basic Testing › search should show one row for valid ID and no data for invalid ID" classname="specs\bank-reconciliation.spec.ts" time="13.125">
+<system-out>
+<![CDATA[Navigating to bank-reconciliation
+
+[[ATTACHMENT|specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium\video.webm]]
+
+[[ATTACHMENT|specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium\error-context.md]]
+Navigating to bank-reconciliation
+
+[[ATTACHMENT|specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\video.webm]]
+
+[[ATTACHMENT|specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\error-context.md]]
+
+[[ATTACHMENT|specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › specs\bank-reconciliation.spec.ts:35:7 › Bank Reconciliation - Basic Testing › search should show one row for valid ID and no data for invalid ID 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 10
+
+      39 |     // Found
+      40 |     await bankPage.searchTransactions('TXN-000001');
+    > 41 |     expect(await bankPage.getVisibleGridRowCount()).toBe(1);
+         |                                                     ^
+      42 |     await expect(bankPage.dataGrid.locator('[data-id="TXN-000001"]')).toBeVisible();
+      43 |     await expect(bankPage.noDataOverlay).toBeHidden();
+      44 |   
+        at C:\Users\ntecadmin\OneDrive\Documents\CV\Pre-Assessment\Aderant\qa-coding-test\qa-coding-test\tests\specs\bank-reconciliation.spec.ts:41:53
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 10
+
+      39 |     // Found
+      40 |     await bankPage.searchTransactions('TXN-000001');
+    > 41 |     expect(await bankPage.getVisibleGridRowCount()).toBe(1);
+         |                                                     ^
+      42 |     await expect(bankPage.dataGrid.locator('[data-id="TXN-000001"]')).toBeVisible();
+      43 |     await expect(bankPage.noDataOverlay).toBeHidden();
+      44 |   
+        at C:\Users\ntecadmin\OneDrive\Documents\CV\Pre-Assessment\Aderant\qa-coding-test\qa-coding-test\tests\specs\bank-reconciliation.spec.ts:41:53
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Bank Reconciliation - Basic Testing › live debugging session" classname="specs\bank-reconciliation.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,325 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\playwright.config.ts",
+    "rootDir": "C:/Users/ntecadmin/OneDrive/Documents/CV/Pre-Assessment/Aderant/qa-coding-test/qa-coding-test/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/ntecadmin/OneDrive/Documents/CV/Pre-Assessment/Aderant/qa-coding-test/qa-coding-test/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/ntecadmin/OneDrive/Documents/CV/Pre-Assessment/Aderant/qa-coding-test/qa-coding-test/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.60.0",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run start:app",
+      "port": 3000,
+      "reuseExistingServer": true,
+      "timeout": 120000
+    }
+  },
+  "suites": [
+    {
+      "title": "specs\\bank-reconciliation.spec.ts",
+      "file": "specs/bank-reconciliation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Bank Reconciliation - Basic Testing",
+          "file": "specs/bank-reconciliation.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should display bank transactions correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 400,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-25T23:09:32.998Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bff6f4665803c5fcc485-777e14c271cd329ab71e",
+              "file": "specs/bank-reconciliation.spec.ts",
+              "line": 6,
+              "column": 7
+            },
+            {
+              "title": "search should show one row for valid ID and no data for invalid ID",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6240,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m10\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m10\u001b[39m\n    at C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts:41:53",
+                        "location": {
+                          "file": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts",
+                          "column": 53,
+                          "line": 41
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 39 |\u001b[39m     \u001b[90m// Found\u001b[39m\n \u001b[90m 40 |\u001b[39m     \u001b[36mawait\u001b[39m bankPage\u001b[33m.\u001b[39msearchTransactions(\u001b[32m'TXN-000001'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m     expect(\u001b[36mawait\u001b[39m bankPage\u001b[33m.\u001b[39mgetVisibleGridRowCount())\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bankPage\u001b[33m.\u001b[39mdataGrid\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-id=\"TXN-000001\"]'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bankPage\u001b[33m.\u001b[39mnoDataOverlay)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m   \u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts",
+                            "column": 53,
+                            "line": 41
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m10\u001b[39m\n\n\u001b[0m \u001b[90m 39 |\u001b[39m     \u001b[90m// Found\u001b[39m\n \u001b[90m 40 |\u001b[39m     \u001b[36mawait\u001b[39m bankPage\u001b[33m.\u001b[39msearchTransactions(\u001b[32m'TXN-000001'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m     expect(\u001b[36mawait\u001b[39m bankPage\u001b[33m.\u001b[39mgetVisibleGridRowCount())\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bankPage\u001b[33m.\u001b[39mdataGrid\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-id=\"TXN-000001\"]'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bankPage\u001b[33m.\u001b[39mnoDataOverlay)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m   \u001b[0m\n\u001b[2m    at C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts:41:53\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Navigating to bank-reconciliation\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-25T23:09:33.558Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\test-results\\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\test-results\\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\test-results\\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts",
+                        "column": 53,
+                        "line": 41
+                      }
+                    },
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6885,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m10\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m10\u001b[39m\n    at C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts:41:53",
+                        "location": {
+                          "file": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts",
+                          "column": 53,
+                          "line": 41
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 39 |\u001b[39m     \u001b[90m// Found\u001b[39m\n \u001b[90m 40 |\u001b[39m     \u001b[36mawait\u001b[39m bankPage\u001b[33m.\u001b[39msearchTransactions(\u001b[32m'TXN-000001'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m     expect(\u001b[36mawait\u001b[39m bankPage\u001b[33m.\u001b[39mgetVisibleGridRowCount())\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bankPage\u001b[33m.\u001b[39mdataGrid\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-id=\"TXN-000001\"]'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bankPage\u001b[33m.\u001b[39mnoDataOverlay)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m   \u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts",
+                            "column": 53,
+                            "line": 41
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m10\u001b[39m\n\n\u001b[0m \u001b[90m 39 |\u001b[39m     \u001b[90m// Found\u001b[39m\n \u001b[90m 40 |\u001b[39m     \u001b[36mawait\u001b[39m bankPage\u001b[33m.\u001b[39msearchTransactions(\u001b[32m'TXN-000001'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m     expect(\u001b[36mawait\u001b[39m bankPage\u001b[33m.\u001b[39mgetVisibleGridRowCount())\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bankPage\u001b[33m.\u001b[39mdataGrid\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-id=\"TXN-000001\"]'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bankPage\u001b[33m.\u001b[39mnoDataOverlay)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m   \u001b[0m\n\u001b[2m    at C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts:41:53\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Navigating to bank-reconciliation\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-25T23:09:40.608Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\test-results\\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\test-results\\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\test-results\\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\test-results\\specs-bank-reconciliation--4e795--and-no-data-for-invalid-ID-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts",
+                        "column": 53,
+                        "line": 41
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bff6f4665803c5fcc485-cc1e8c1d2ff62a2943c6",
+              "file": "specs/bank-reconciliation.spec.ts",
+              "line": 35,
+              "column": 7
+            },
+            {
+              "title": "live debugging session",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts",
+                        "line": 57,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-25T23:09:47.802Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "C:\\Users\\ntecadmin\\OneDrive\\Documents\\CV\\Pre-Assessment\\Aderant\\qa-coding-test\\qa-coding-test\\tests\\specs\\bank-reconciliation.spec.ts",
+                            "line": 57,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "bff6f4665803c5fcc485-6a96c65e7ba40932cd27",
+              "file": "specs/bank-reconciliation.spec.ts",
+              "line": 57,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-05-25T23:09:31.144Z",
+    "duration": 16865.843999999997,
+    "expected": 1,
+    "skipped": 1,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
